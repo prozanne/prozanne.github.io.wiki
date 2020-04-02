@@ -66,14 +66,17 @@ You don’t need to develop the application for testing media content.
 ![][5]
 **1. Streaming URL**
 * You can check the streaming URL at the top of media player page.
+`media player page => the media player page`
 
 **2. Log**
 * Logs can be checked on the website and TV application
+`[효진] 두 군데 모두 볼 수 있음을 어필하기 위해 끝에 both를 붙여볼까요! Logs can be checked on the website and TV application both`
 
 **3. Video Information**
 * State
    - NONE / IDLE / READY / PLAYING / PAUSED
    - If you want getting more information of state, Please check [AVPlay Life-cycle](https://developer.samsung.com/smarttv/develop/guides/multimedia/media-playback/using-avplay.html).
+`[효진] If you want getting => If you want to get more infromation of the state`
 * Range
    - Start time and duration of live streaming.
 * Duration
@@ -89,7 +92,9 @@ You don’t need to develop the application for testing media content.
    Seek To 10s / Trick Play / Jump FW 10s / Jump BW 10s
    Select Track / Display Mode / Subtitle On&OFF / Subtitle Sync
 * It provides many fetures for media content test.
+`[효진] It provides various features for testing the media content 이 의미적으로 좋지 않을까요?`
 * You can check what to supplement in your service by checking error message that occur through various tests using the  video controller. 
+`[효진] 어떤 의미인지 와닿지 않네요. Through the occurred error messages during various tests (using video controller), you can check what to supplement for your service. 이 의미가 맞나요?`
 
 
 # Supported Platforms
