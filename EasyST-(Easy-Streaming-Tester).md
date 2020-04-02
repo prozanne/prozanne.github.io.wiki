@@ -113,4 +113,4 @@ Please check the following links to check the media spec of Samsung TV and AVPla
   [3]: /media/4506/main_with_8pin_2.png
   [4]: /media/4505/sd_tv_pincode.png
   [5]: /media/4489/sd_tv.png
- [6]: /media/4502/tv-client-send-url.gif
+  [6]: /media/4502/tv-client-send-url.gif
